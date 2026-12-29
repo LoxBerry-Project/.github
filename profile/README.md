@@ -8,6 +8,8 @@ LoxBerry läuft auf dem Raspberry Pi, auf anderen Einplatinenrechnern, auf PCs u
 
 **[Installation](https://wiki.loxberry.de/installation_von_loxberry/start)** · **[Wiki](https://wiki.loxberry.de/)** · **[Plugins](https://wiki.loxberry.de/plugins/start)** · **[Forum](https://www.loxforum.com/forum/projektforen/loxberry)** · **[Statistik](https://stats.loxberry.de/)**
 
+❤️ Ihr wollt uns unterstützen? [Hier könnt ihr Sponsor werden](https://github.com/sponsors/LoxBerry-Project), monatlich oder einmalig. LoxBerry bleibt für alle kostenlos.
+
 ### Beispiele für Plugins
 
 | Bereich | Plugins |
@@ -43,4 +45,4 @@ Die meisten Plugins liegen in den Repositories ihrer Autoren.
 
 LoxBerry is a small additional computer for the Loxone smart home. It connects devices and services to the Miniserver that Loxone does not support out of the box. New features are added as plugins, and everything is operated in the browser. It runs on the Raspberry Pi, other single-board computers, PCs and virtual machines, and is free and open source (Apache License 2.0).
 
-[Wiki in English](https://wiki.loxberry.de/en/start) · [Releases](https://github.com/LoxBerry-Project/Loxberry/releases) · [Discussions](https://github.com/LoxBerry-Project/Loxberry/discussions) · [Report a bug](https://github.com/LoxBerry-Project/Loxberry/issues/new/choose) · [Report a vulnerability privately](https://github.com/LoxBerry-Project/Loxberry/security/advisories/new)
+[Wiki in English](https://wiki.loxberry.de/en/start) · [Releases](https://github.com/LoxBerry-Project/Loxberry/releases) · [Discussions](https://github.com/LoxBerry-Project/Loxberry/discussions) · [Report a bug](https://github.com/LoxBerry-Project/Loxberry/issues/new/choose) · [Report a vulnerability privately](https://github.com/LoxBerry-Project/Loxberry/security/advisories/new) · [Become a sponsor](https://github.com/sponsors/LoxBerry-Project)
